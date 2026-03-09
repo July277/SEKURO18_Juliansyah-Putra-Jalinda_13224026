@@ -1,0 +1,1 @@
+# SEKURO18_Juliansyah-Putra-Jalinda_13224026
